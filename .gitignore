@@ -1,0 +1,54 @@
+# Environment variables (contains API keys)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Model files (too large for GitHub)
+*.h5
+*.hdf5
+*.pkl
+*.pth
+
+# Dataset folders (too large)
+Data/
+Datasets/
+Training_Data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Training outputs
+training_history.png
+*.png
+
+# Temporary files
+test_translation.py
+cleanup_folders.py
+check_dataset_balance.py
+update_class_names.py
+organize_datasets.py
+clean_dataset.py
+genai_test.py
+genai.py
+list_models.py
+prepare_training_data.py
